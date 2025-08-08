@@ -1,0 +1,358 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+
+body {
+    background-color: #fff0f5; 
+    color: #5c3a47; 
+}
+
+.first {
+    background-color: #d68d99; 
+    padding: 10px 20px;
+    text-align: center;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.topbar span {
+    color: #5c3a47;
+}
+
+.btn-contact {
+    background-color: #e89cae;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-contact:hover {
+    background-color: #d88097;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container img {
+   
+    border-radius: 10px;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: left;
+   
+}
+
+.navbar {
+    background-color: #fcd6de;
+    padding: 10px 0;
+    text-align: center;
+    border-top: 1px solid #f8b6c3;
+    border-bottom: 1px solid #f8b6c3;
+}
+
+.navbar ul {
+    list-style: none;
+}
+
+.navbar li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #5c3a47;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #e87ca2;
+}
+
+.hero {
+    background: linear-gradient(to bottom right, #f7c7d6, #f5c1cb);
+    text-align: center;
+    padding: 60px 20px;
+    border-radius: 20px;
+    margin: 30px;
+    box-shadow: 0 4px 20px rgba(248, 193, 206, 0.4);
+}
+
+.hero h2 {
+    font-size: 48px;
+    font-family: 'Great Vibes', cursive;
+    color:  #a01d51;
+}
+
+.hero h4 {
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 10px;
+    color: #7e4a5d;
+}
+
+.btn {
+    background-color: #e89cae;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background0.3s;
+}
+
+.btn:hover {
+    background-color: #d56b89;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Open+Sans:wght@400;600&display=swap');
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #fff0f5; 
+  margin: 0;
+  padding: 0;
+}
+
+.sign {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #ffe6ee; 
+}
+
+.sign h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5em;
+  color: #a01d51 ;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  background-color: #fff; 
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(204, 51, 102, 0.15); 
+  width: 280px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px rgba(204, 51, 102, 0.3);
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: #d6336c; 
+  font-size: 1.5em;
+  margin: 10px 0;
+  font-family: 'Playfair Display', serif;
+}
+
+.card h4 {
+  color: #6b2e46; 
+  font-weight: 400;
+  margin: 5px 0;
+  font-size: 0.95em;
+}
+
+
+.holiday {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 60px 20px;
+  background-image: 
+    linear-gradient(to right, rgba(253, 221, 230, 0.9), rgba(251, 227, 239, 0.9)), 
+    url('cakebg.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-top: 2px solid #f9c5d1;
+  border-bottom: 2px solid #f9c5d1;
+}
+
+
+.holiday-text {
+  max-width: 300px;
+  margin: 10px;
+}
+
+.holiday-text h2 {
+  font-size: 32px;
+  color: #d63384; 
+  margin-bottom: 20px;
+}
+
+.discount {
+  background-color: #fff;
+  color: #d63384;
+  font-size: 22px;
+  font-weight: bold;
+  padding: 12px 18px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(214, 51, 132, 0.1);
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.btn.gold {
+  background-color: #ffb3c6;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn.gold:hover {
+  background-color: #ff94b6;
+}
+
+.process{
+  
+    background-image: url(process.jpg);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size:contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+
+
+.holiday-img img {
+  width: 280px;
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  margin: 10px;
+}
+
+
+
+.footer {
+    background-color: #ffe4ec; 
+    padding: 20px 0;
+    text-align: center;
+    font-family: 'Open Sans', sans-serif;
+    color: #4a4a4a;
+    border-top: 2px solid #f3c1d3;
+}
+
+.footer p {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #c63b7d;
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.socials a img {
+    width: 50px;
+    height: 50px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.socials a img:hover {
+    transform: scale(1.2);
+    filter: brightness(1.2);
+}
+
+@media (max-width: 600px) {
+    .socials {
+        flex-direction: row;
+        gap: 15px;
+    }
+
+    .footer p {
+        font-size: 25px;
+    }
+}
+.news{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+}
+.newsc{
+  box-shadow: #ae1150;
+  background-color: #fdfcfc;
+  border-radius: 20px;
+  width: 280px;
+  padding: 20px;
+  
+}
+.newsc img {
+   width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+.newsc h3{
+   color: #d6336c;
+  font-size: 1.5em;
+  margin: 10px 0;
+  font-family: 'Playfair Display', serif;
+}
+.newsc h4{
+    color: #6b2e46; 
+  font-weight: 400;
+  margin: 5px 0;
+  font-size: 0.95em;
+}
+.newsc:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px rgba(204, 51, 102, 0.3);
+}
+
